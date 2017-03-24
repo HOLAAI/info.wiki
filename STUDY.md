@@ -32,7 +32,7 @@
 - 총 6명 
 
 지원방법 (아래의 링크로 지원) 
-- 지원하기 
+- [지원하기_링크](https://docs.google.com/forms/d/e/1FAIpQLSfBYvrh1mZGHR-rNKig9Qc94p75MblgAh_5oOAdMeqQtLz5cA/viewform?usp=sf_link) 
 
 지원마감일 
 
