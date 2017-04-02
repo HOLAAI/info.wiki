@@ -1,3 +1,5 @@
+### **지원을 마감 합니다.**
+
 인공지능 기술스터디 커뮤니티 HOLA의 머신러닝 스터디 그룹에서 같이 연구할 사람을 모집합니다.  
 [HOLA소개링크](https://github.com/HOLAAI/info/wiki)
 
@@ -34,11 +36,12 @@
 - 총 6명 
 
 지원방법 (아래의 링크로 지원) 
-- [지원하기_링크](https://docs.google.com/forms/d/e/1FAIpQLSfBYvrh1mZGHR-rNKig9Qc94p75MblgAh_5oOAdMeqQtLz5cA/viewform?usp=sf_link) 
+**- 지원 마감 **
 
 지원마감일 
 
-- 4월 5일 (사정상 조기마감 될수도 있습니다)
+**- 지원자가 많아서 조기 마감 합니다.**
+
 - 만약 지원자가 많을경우 부득이하게 지원해주신 분들중에 선별할 수 밖에 없으며 선별 되신 분들께 개별 연락을 드립니다.
 
 지원조건 
