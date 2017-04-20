@@ -29,6 +29,7 @@ Do.AI 머신러닝 스터디 그룹에서 멤버를 모집합니다.
 
 **교재**  : Deep Learning with Python
 
+<br />
 
 **진행주기** 
 
