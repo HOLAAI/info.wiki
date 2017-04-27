@@ -1,7 +1,7 @@
 <br />
 
 
-### ** [HOLA](https://github.com/HOLAAI/info/wiki) 의 2번째 머신러닝 스터디 그룹이 오픈합니다.!!   **
+### **[HOLA](https://github.com/HOLAAI/info/wiki) 의 2번째 머신러닝 스터디 그룹이 오픈합니다.!!**
 
 <br />
 
