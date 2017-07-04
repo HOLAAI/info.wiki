@@ -6,5 +6,4 @@
 
  [큐리오시티 - Tensorflow 이야기 (1)](http://blog.naver.com/pdc222/221030542520)
 
- [큐리오시티 - Tensorflow 이야기 (1)](http://blog.naver.com/pdc222/221030542520)
 
