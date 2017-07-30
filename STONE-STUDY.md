@@ -95,4 +95,4 @@ _효율적인 스터디 진행을 위하여 부득이하게 아래와 같이 제
 
 <br />
 
-* 지원자가 많을 경우 부득이하게 선별을 합니다.
+* 지원자가 많을 경우 부득이하게 선별을 합니다.  [HOLA FAQ](https://github.com/HOLAAI/info/wiki/HOLA-FAQ) 
